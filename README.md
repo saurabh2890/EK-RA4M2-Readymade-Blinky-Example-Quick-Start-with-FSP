@@ -1,5 +1,5 @@
 # EK-RA4M2-Readymade-Blinky-Example-Quick-Start-with-FSP
-In this video, we explore the *readymade Blinky example project* available in the Renesas RA Flexible Software Package (FSP). This is the fastest way to get started with the *EK- RA4M2 microcontroller* without writing code from scratch.
+In this video, we explore the *readymade Blinky example project* available in the Renesas RA Flexible Software Package (FSP). This is the fastest way to get started with the *EK-RA4M2 microcontroller* without writing code from scratch.
 EK-RA4M2 Readymade Blinky Example | Quick Start with FSP | EFY By Saurabh*
 
 For Details description Please find below Link. I have explained here in details.
@@ -34,7 +34,7 @@ Debugging a pre-built application
 
 🧰 *Tools & Hardware Used:*
 
-EK-RA6M3 Evaluation Kit
+EK-RA4M2 Evaluation Kit
 e² studio IDE
 Renesas FSP (Flexible Software Package)
 USB Debug Interface
